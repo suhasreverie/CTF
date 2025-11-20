@@ -1,0 +1,6 @@
+break *0x1100
+run < test_input.txt
+continue
+x/32xb $rdi
+x/32xb $rsi
+quit
