@@ -1,0 +1,45 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Environments
+.env
+.venv
+env/
+venv/
+ENV/
+env.bak/
+venv.bak/
+
+# IDEs
+.vscode/
+.idea/
+
+# Challenge artifacts - Keep these for now to organize them
+# *.png
+# *.jpg
+# *.wav
+# *.mp3
+# *.pcap
+# *.pcapng
+# *.db
+# *.sqlite
+# *.log
+# *.zip
+# *.tar.gz
+# *.rar
+# *.7z
+# *.shp
+# *.shx
+# *.dbf
+
+# SageMath
+*.sage.py
+
+# Temporary files
+temp/
+tmp/
+*.tmp
+*.bak
+*.swp
